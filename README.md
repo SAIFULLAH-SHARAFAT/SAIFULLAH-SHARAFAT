@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="./assets/MD_Saifullah_Sharafat.svg" alt="Perception becomes geometry" />
+<img width="100%" src="./assets/MD_Saifullah_Sharafat.svg" alt="Pipeline from field IoT sensors and edge devices to computer vision, calibration and decisions" />
 <h1>MD Shaifullah Sharafat</h1>
 <p><b>Machine Learning Researcher · Trustworthy Computer Vision · Sensor-based AI for Agriculture</b></p>
 <img width="700" src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=18&amp;duration=3300&amp;pause=1400&amp;color=22D3EE&amp;center=true&amp;vCenter=true&amp;width=700&amp;lines=Robust+vision+under+shortcuts+and+domain+shift;Learning+from+incomplete+labels+in+field+imagery;Edge+AI%3A+from+sensor+signals+to+decisions" alt="Robust vision, incomplete labels, edge AI" />
