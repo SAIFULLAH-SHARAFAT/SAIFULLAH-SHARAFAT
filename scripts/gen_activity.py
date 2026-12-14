@@ -52,8 +52,8 @@ def render(data):
     st = stats(data)
     weeks = data["weeks"]
     mx = max(1, st["best"])
-    CW, GAP, DX, DY, HMAX = 22, 5, 9, 7, 165
-    X0, Y0 = 70, 470
+    CW, GAP, DX, DY, HMAX = 22, 5, 9, 7, 230
+    X0, Y0 = 70, 585
     parts = []
     # bars: back rows (j high) first
     for j in range(6, -1, -1):
@@ -77,17 +77,17 @@ def render(data):
     for i, w in enumerate(weeks):
         m = datetime.date.fromisoformat(w[0][0]).strftime("%b")
         if m != last and i < len(weeks) - 1:
-            months.append(f'<text x="{X0 + i*(CW+GAP)}" y="{Y0+34}" class="m">{m.upper()}</text>')
+            months.append(f'<text x="{X0 + i*(CW+GAP)}" y="{Y0+42}" class="m">{m.upper()}</text>')
         last = m
     def card(x, n, label, sub):
-        return (f'<g transform="translate({x},0)"><rect y="28" width="355" height="110" rx="14" fill="#0a1426" fill-opacity=".85" stroke="#22d3ee" stroke-opacity=".35"/>'
-                f'<text x="24" y="88" class="n">{n}</text><text x="24" y="114" class="l">{label}</text>'
-                f'<text x="331" y="114" text-anchor="end" class="s">{sub}</text></g>')
+        return (f'<g transform="translate({x},0)"><rect y="24" width="355" height="160" rx="14" fill="#0a1426" fill-opacity=".85" stroke="#22d3ee" stroke-opacity=".35"/>'
+                f'<text x="24" y="102" class="n">{n}</text><text x="24" y="142" class="l">{label}</text>'
+                f'<text x="24" y="170" class="s">{sub}</text></g>')
     cards = (card(60, st["total"], "CONTRIBUTIONS", "last 12 months") +
              card(435, st["current"], "CURRENT STREAK", "days") +
              card(810, st["longest"], "LONGEST STREAK", "days") +
              card(1185, st["best"], "BEST DAY", f'{st["active"]} active days'))
-    svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="540" viewBox="0 0 1600 540" role="img" aria-label="3D GitHub contribution skyline: {st['total']} contributions in the last year, current streak {st['current']} days, longest streak {st['longest']} days">
+    svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="660" viewBox="0 0 1600 660" role="img" aria-label="3D GitHub contribution skyline: {st['total']} contributions in the last year, current streak {st['current']} days, longest streak {st['longest']} days">
 <defs>
 <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#050b14"/><stop offset=".6" stop-color="#0a1426"/><stop offset="1" stop-color="#120a26"/></linearGradient>
 <linearGradient id="ln" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#a78bfa"/></linearGradient>
@@ -96,10 +96,10 @@ def render(data):
 <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#22d3ee" stroke-opacity=".06"/></pattern>
 <filter id="g" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
 <style>
-.n{{font:700 56px 'Segoe UI',Helvetica,Arial,sans-serif;fill:#e6f7ff}}
-.l{{font:600 14px 'Courier New',monospace;fill:#22d3ee;letter-spacing:3px}}
-.s{{font:400 13px 'Segoe UI',Helvetica,Arial,sans-serif;fill:#8aa0b8}}
-.m{{font:600 12px 'Courier New',monospace;fill:#5f7691;letter-spacing:2px}}
+.n{{font:700 88px 'Segoe UI',Helvetica,Arial,sans-serif;fill:#e6f7ff}}
+.l{{font:700 24px 'Courier New',monospace;fill:#22d3ee;letter-spacing:2px}}
+.s{{font:400 22px 'Segoe UI',Helvetica,Arial,sans-serif;fill:#8aa0b8}}
+.m{{font:700 20px 'Courier New',monospace;fill:#7d93ad;letter-spacing:2px}}
 .b{{transform-box:fill-box;transform-origin:50% 100%;animation:rise 1.4s cubic-bezier(.2,.9,.3,1) backwards, pulse 6s ease-in-out 1.6s infinite}}
 @keyframes rise{{from{{transform:scaleY(0);opacity:0}}to{{transform:scaleY(1);opacity:1}}}}
 @keyframes pulse{{0%,100%{{opacity:1}}50%{{opacity:.78}}}}
@@ -108,15 +108,15 @@ def render(data):
 .float{{animation:fl 5s ease-in-out infinite}}@keyframes fl{{50%{{transform:translateY(-10px)}}}}
 </style>
 </defs>
-<rect width="1600" height="540" rx="18" fill="url(#bg)"/><rect width="1600" height="540" rx="18" fill="url(#grid)"/>
-<ellipse cx="800" cy="430" rx="720" ry="120" fill="url(#halo)"/>
-<rect x=".5" y=".5" width="1599" height="539" rx="18" fill="none" stroke="#22d3ee" stroke-opacity=".35"/>
+<rect width="1600" height="660" rx="18" fill="url(#bg)"/><rect width="1600" height="660" rx="18" fill="url(#grid)"/>
+<ellipse cx="800" cy="540" rx="720" ry="120" fill="url(#halo)"/>
+<rect x=".5" y=".5" width="1599" height="659" rx="18" fill="none" stroke="#22d3ee" stroke-opacity=".35"/>
 {cards}
 <g>{''.join(parts)}</g>
-<rect class="scan" x="0" y="170" width="300" height="320" fill="url(#beam)" style="mix-blend-mode:screen"/>
+<rect class="scan" x="0" y="210" width="300" height="400" fill="url(#beam)" style="mix-blend-mode:screen"/>
 {''.join(months)}
-<text x="1540" y="168" text-anchor="end" class="m">CONTRIBUTION SKYLINE · LIVE FROM GITHUB</text>
-<g class="float"><circle cx="1500" cy="200" r="3" fill="#22d3ee" opacity=".8"/><circle cx="120" cy="190" r="2.5" fill="#a78bfa" opacity=".8"/><circle cx="1380" cy="260" r="2" fill="#c084fc" opacity=".7"/></g>
+<text x="1540" y="232" text-anchor="end" class="m">CONTRIBUTION SKYLINE · LIVE FROM GITHUB</text>
+<g class="float"><circle cx="1500" cy="260" r="4" fill="#22d3ee" opacity=".8"/><circle cx="120" cy="190" r="2.5" fill="#a78bfa" opacity=".8"/><circle cx="1380" cy="260" r="2" fill="#c084fc" opacity=".7"/></g>
 </svg>'''
     return svg
 
