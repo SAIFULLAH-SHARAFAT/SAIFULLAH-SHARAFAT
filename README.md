@@ -87,7 +87,7 @@ I am a **Computer Science and Engineering graduate of North South University** (
 | **2024-2025** | **Capstone Research Lead**, North South University & Habiganj Agricultural University | End-to-end IoT-AI crop system, from problem formulation to first-author publication |
 | **2024-2025** | **Research Assistant**, Habiganj Agricultural University (Dr. Mohammad Aminul Islam) | AI/ML and IoT support, sensor data collection, preparation and analysis |
 
-**Education:** B.Sc. in CSE, North South University, 2020-2025 · Major GPA 3.48 · Final-semester GPA 3.87 · **TOEFL iBT 90**
+**Education:** B.Sc. in CSE, North South University, 2020-2025 ·
 
 ## Toolkit
 
