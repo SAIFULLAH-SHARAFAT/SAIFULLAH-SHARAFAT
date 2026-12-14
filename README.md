@@ -93,11 +93,12 @@ I am a **Computer Science and Engineering graduate of North South University** (
 
 <div align="center">
 
-[![Core toolkit](https://skillicons.dev/icons?i=python,pytorch,tensorflow,opencv,sklearn,numpy,pandas&theme=dark)](https://skillicons.dev)
-
-[![Systems toolkit](https://skillicons.dev/icons?i=cpp,raspberrypi,arduino,linux,bash,git,github,latex&theme=dark)](https://skillicons.dev)
+<img width="100%" src="./assets/toolkit.svg" alt="3D toolkit: machine learning, trustworthy AI, programming, embedded and edge" />
 
 </div>
+
+<details>
+<summary><b>＋ Full toolkit details</b></summary>
 
 | Area | Experience |
 |---|---|
@@ -105,6 +106,8 @@ I am a **Computer Science and Engineering graduate of North South University** (
 | **Trustworthy AI & evaluation** | Shortcut and distribution-shift analysis, partial-label modelling, calibration, corruption robustness, paired-seed and bootstrap evaluation, ablation and failure analysis |
 | **Programming** | Python (primary), SQL, Bash · NumPy, pandas · Linux, Git/GitHub, LaTeX · C/C++ and MATLAB (working) |
 | **Embedded & edge** | Raspberry Pi, ESP32, Arduino, UART/I2C/SPI, environmental sensors, edge inference, telemetry |
+
+</details>
 
 ## Training
 
