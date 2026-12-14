@@ -11,7 +11,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0D1117?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shaifullah-sharafat/)
 [![Email](https://img.shields.io/badge/Email-Contact-0D1117?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shaifullah.sharafat@northsouth.edu)
 
-<img width="100%" src="./assets/telemetry.svg" alt="80 citations, 2 journal papers, 1 under review, rank 155 of 1009" />
+<img width="100%" src="./assets/telemetry.svg" alt="80 citations, 2 journal papers, 1 under review, h-index 2" />
 
 <p><a href="#research-profile">About</a> &nbsp;/&nbsp; <a href="#publications">Papers</a> &nbsp;/&nbsp; <a href="#research-in-progress">Research</a> &nbsp;/&nbsp; <a href="#experience">Experience</a> &nbsp;/&nbsp; <a href="#toolkit">Toolkit</a></p>
 
@@ -69,7 +69,7 @@ I am a **Computer Science and Engineering graduate of North South University** (
 <ul>
 <li>3D/2.5D pipeline with acquisition-group-held-out validation, calibration, domain-shift stress tests and ablations</li>
 <li>Out-of-fold log loss <b>0.290</b>, AUROC <b>0.946</b></li>
-<li>Public leaderboard log loss 0.313, AUROC 0.930 · <b>rank 155 / 1,009</b></li>
+<li>Public leaderboard log loss 0.313, AUROC 0.930</li>
 </ul>
 <a href="https://github.com/SAIFULLAH-SHARAFAT/DaT-Parkinson-Challenger"><strong>Repository →</strong></a>
 <h3>🗣️ Social-bias drift across Bangla forms</h3>
@@ -149,9 +149,13 @@ I am a **Computer Science and Engineering graduate of North South University** (
 
 ## GitHub activity
 
-<p align="center">
-  <img width="57%" src="https://streak-stats.demolab.com?user=SAIFULLAH-SHARAFAT&amp;hide_border=true&amp;background=0D1117&amp;ring=22D3EE&amp;fire=A78BFA&amp;currStreakLabel=22D3EE&amp;sideLabels=94A3B8&amp;dates=64748B&amp;currStreakNum=E2E8F0&amp;sideNums=E2E8F0" alt="GitHub contribution streak" />
-</p>
+<div align="center">
+
+<img width="100%" src="./assets/activity.svg" alt="3D contribution skyline with streak statistics" />
+
+<img width="100%" src="https://raw.githubusercontent.com/SAIFULLAH-SHARAFAT/SAIFULLAH-SHARAFAT/output/github-snake-dark.svg" alt="Contribution snake animation" />
+
+</div>
 
 ## Let's connect
 
