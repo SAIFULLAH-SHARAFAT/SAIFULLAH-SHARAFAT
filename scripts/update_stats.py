@@ -11,6 +11,7 @@ STATS = ROOT / "assets" / "stats.json"
 TEMPLATE = ROOT / "assets" / "telemetry.template.svg"
 OUT = ROOT / "assets" / "telemetry.svg"
 BADGE = ROOT / "assets" / "scholar-badge.json"
+BADGE_SVG = ROOT / "assets" / "scholar-badge.svg"
 
 def load():
     return json.loads(STATS.read_text(encoding="utf-8"))
@@ -40,6 +41,14 @@ def main():
     BADGE.write_text(json.dumps({"schemaVersion": 1, "label": "Google Scholar",
         "message": f"{stats['citations']} citations", "color": "0D1117",
         "namedLogo": "googlescholar", "labelColor": "0D1117"}) + "\n", encoding="utf-8")
+    msg = f"{stats['citations']} CITATIONS"
+    lw, rw = 150, 22 + 11 * len(msg)
+    BADGE_SVG.write_text(f'''<svg xmlns="http://www.w3.org/2000/svg" width="{lw+rw}" height="28" role="img" aria-label="Google Scholar: {msg.lower()}"><title>Google Scholar: {msg.lower()}</title>
+<rect width="{lw+rw}" height="28" rx="4" fill="#0D1117"/><rect x="{lw}" width="{rw}" height="28" rx="4" fill="#0D1117"/>
+<rect x=".5" y=".5" width="{lw+rw-1}" height="27" rx="4" fill="none" stroke="#22d3ee" stroke-opacity=".55"/>
+<path d="M14 19.5 L9 14 L14 8 L19 14Z" fill="#4285F4"/><circle cx="14" cy="17.5" r="4.2" fill="#fff"/>
+<g font-family="Verdana,DejaVu Sans,sans-serif" font-size="11" font-weight="700" letter-spacing=".5" text-anchor="middle">
+<text x="{(lw+26)//2}" y="18" fill="#fff">GOOGLE SCHOLAR</text><text x="{lw+rw//2}" y="18" fill="#22d3ee">{msg}</text></g></svg>''', encoding="utf-8")
 
 if __name__ == "__main__":
     main()

@@ -5,7 +5,7 @@
 <p><b>Machine Learning Researcher · Trustworthy Computer Vision · Sensor-based AI for Agriculture</b></p>
 <img width="700" src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=18&amp;duration=3300&amp;pause=1400&amp;color=22D3EE&amp;center=true&amp;vCenter=true&amp;width=700&amp;lines=Robust+vision+under+shortcuts+and+domain+shift;Learning+from+incomplete+labels+in+field+imagery;Edge+AI%3A+from+sensor+signals+to+decisions" alt="Robust vision, incomplete labels, edge AI" />
 
-[![Google Scholar](https://img.shields.io/endpoint?style=for-the-badge&url=https%3A%2F%2Fraw.githubusercontent.com%2FSAIFULLAH-SHARAFAT%2FSAIFULLAH-SHARAFAT%2Fmain%2Fassets%2Fscholar-badge.json)](https://scholar.google.com/citations?user=Y1GviSYAAAAJ&hl=en)
+[![Google Scholar](./assets/scholar-badge.svg)](https://scholar.google.com/citations?user=Y1GviSYAAAAJ&hl=en)
 [![ResearchGate](https://img.shields.io/badge/ResearchGate-Profile-0D1117?style=for-the-badge&logo=researchgate&logoColor=00CCBB)](https://www.researchgate.net/profile/Md-Sharafat-2)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0005--7757--6950-0D1117?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0009-0005-7757-6950)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0D1117?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shaifullah-sharafat/)
