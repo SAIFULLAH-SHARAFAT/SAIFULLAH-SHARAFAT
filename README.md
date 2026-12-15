@@ -93,19 +93,47 @@ I am a **Computer Science and Engineering graduate of North South University** (
 
 <div align="center">
 
-<img width="100%" src="./assets/toolkit.svg" alt="3D toolkit: machine learning, trustworthy AI, programming, embedded and edge" />
+<img width="100%" src="./assets/toolkit.svg" alt="Toolkit in four lanes: learn, evaluate, build, deploy" />
+
+<sub><i>Tap a lane below to see where each tool is used.</i></sub>
 
 </div>
 
 <details>
-<summary><b>＋ Full toolkit details</b></summary>
+<summary><b>Learn</b> · PyTorch · TensorFlow · scikit-learn · Swin / ViT · DETR</summary>
 
-| Area | Experience |
-|---|---|
-| **Machine learning** | PyTorch, TensorFlow, scikit-learn · CNNs, Vision Transformers, Swin, DETR-style detectors, instance segmentation, self-supervised learning, multimodal fusion |
-| **Trustworthy AI & evaluation** | Shortcut and distribution-shift analysis, partial-label modelling, calibration, corruption robustness, paired-seed and bootstrap evaluation, ablation and failure analysis |
-| **Programming** | Python (primary), SQL, Bash · NumPy, pandas · Linux, Git/GitHub, LaTeX · C/C++ and MATLAB (working) |
-| **Embedded & edge** | Raspberry Pi, ESP32, Arduino, UART/I2C/SPI, environmental sensors, edge inference, telemetry |
+- **Self-supervised pretraining (SimSiam)** with attention-enhanced CNNs for Spinach leaf disease detection (PLOS ONE).
+- **Color-aware Swin Transformers** with RGB-HSV fusion, gating, EMA training and token attention for tea leaf disease and pest classification.
+- **DETR-style detectors and instance segmentation** with a selection-aware unmatched-query likelihood for structured label omissions.
+- **Classical ensembles and tabular deep models** for crop recommendation from soil and weather data.
+
+</details>
+
+<details>
+<summary><b>Evaluate</b> · Calibration · Robustness · Shortcut tests · Bootstrap CIs · Ablations</summary>
+
+- **Shortcut audits:** capture session almost determines species in a weed dataset (Cramér's V = 0.98).
+- **Paired-seed and bootstrap evaluation** with pre-specified effect sizes and sealed test splits.
+- **Corruption robustness** with controlled color, noise and shadow perturbations, plus consensus explainability across multiple CAM methods.
+- **Calibration and domain-shift stress tests** with acquisition-group-held-out validation on 3D DaT-SPECT data.
+
+</details>
+
+<details>
+<summary><b>Build</b> · Python · SQL · Bash · Git · LaTeX</summary>
+
+- **Python** (primary) with NumPy and pandas for pipelines, experiments and analysis; **SQL** for data work.
+- **Bash, Linux and Git/GitHub** for reproducible runs and version control; **LaTeX** for papers.
+- C/C++ and MATLAB at working familiarity.
+
+</details>
+
+<details>
+<summary><b>Deploy</b> · Raspberry Pi · ESP32 · Arduino · FreeRTOS · Edge inference</summary>
+
+- **Raspberry Pi** sensing and edge-computing stack: acquisition, preprocessing, model inference, telemetry and cloud monitoring (Smart Agricultural Technology).
+- **ESP32, FreeRTOS and sensor buses** (UART, I2C, SPI) for embedded sensing and real-time telemetry at Neways International.
+- **Arduino** and environmental sensors for soil NPK, pH, moisture, temperature and humidity.
 
 </details>
 
